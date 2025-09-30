@@ -39,7 +39,7 @@ A powerful, intelligent web scraping tool that extracts content from websites an
 
 ### Option 1: Easy Launcher
 ```bash
-git clone https://github.com/yourusername/advanced-web-scraper.git
+git clone https://github.com/Adityas221b/advanced-web-scraper.git
 cd advanced-web-scraper
 pip install -r requirements.txt
 python start.py
@@ -59,7 +59,7 @@ python gui_scraper.py
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/advanced-web-scraper.git
+   git clone https://github.com/Adityas221b/advanced-web-scraper.git
    cd advanced-web-scraper
    ```
 
